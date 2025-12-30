@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="theme-color" content="#d4af37">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Clarks Amer Jaipur">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Clarks Amer Jaipur - Luxury Hotel | New Year 2026</title>
+    <meta name="description" content="Experience luxury at Clarks Amer Jaipur. Book your stay for New Year 2026 and enjoy world-class amenities in the Pink City.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- SEO / Social -->
+    <link rel="icon" href="images/hero-bg.jpg.webp" type="image/webp">
+    <link rel="canonical" href="https://www.clarksamerjaipur.com/">
+    <meta property="og:title" content="Clarks Amer Jaipur - Luxury Hotel | New Year 2026">
+    <meta property="og:description" content="Experience luxury at Clarks Amer Jaipur. Book your stay for New Year 2026 and enjoy world-class amenities in the Pink City.">
+    <meta property="og:image" content="images/hero-bg.jpg.webp">
+    <meta property="og:type" content="hotel">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Clarks Amer Jaipur - Luxury Hotel | New Year 2026">
+    <meta name="twitter:description" content="Experience luxury at Clarks Amer Jaipur. Book your stay for New Year 2026 and enjoy world-class amenities in the Pink City.">
+    <meta name="twitter:image" content="images/hero-bg.jpg.webp">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#home" class="logo">
+                    <img src="images/clarks-logo.png" alt="Clarks Amer Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <h1 class="logo-text">CLARKS AMER</h1>
+                    <span class="logo-subtitle">JAIPUR</span>
+                </a>
+                <ul class="nav-menu" id="navMenu" role="menu" aria-hidden="true">
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#restaurant" class="nav-link">Restaurant</a></li>
+                    <li><a href="#rooms" class="nav-link">Rooms</a></li>
+                    <li><a href="#spa" class="nav-link">Spa</a></li>
+                    <li><a href="#stories" class="nav-link">Stories</a></li>
+                </ul>
+                <button class="book-btn-nav" onclick="openBooking()">Book a Stay</button>
+                <div class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="images/Facade_Clarks_Amer_Jaipur_-_5_Star_Hotel_in_Jaipur_.webp">
+                <source src="images/hotel-video.mp4" type="video/mp4">
+                <source src="images/hotel-video.webm" type="video/webm">
+                <!-- Fallback image for browsers that don't support video -->
+                <div class="hero-bg-image" style="background-image: url('images/Facade_Clarks_Amer_Jaipur_-_5_Star_Hotel_in_Jaipur_.webp');"></div>
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="hero-particles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-icon">✨</span>
+                <span class="badge-text">Welcome 2026</span>
+                <span class="badge-icon">✨</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Experience</span>
+                <span class="title-line highlight">Luxury & Heritage</span>
+                <span class="title-line">in the Pink City</span>
+            </h1>
+            <p class="hero-subtitle">Where Rajasthan's Royal Legacy Meets Contemporary Elegance</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="openBooking()">
+                    <span>Book Your Stay</span>
+                    <span class="btn-arrow">→</span>
+                </button>
+                <button class="btn-secondary" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">
+                    <span>Discover More</span>
+                    <span class="btn-arrow">↓</span>
+                </button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Years of Excellence</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">200+</span>
+                    <span class="stat-label">Luxury Rooms</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">4.8★</span>
+                    <span class="stat-label">Guest Rating</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-decoration">
+            <div class="floating-elements">
+                <div class="floating-element elem-1">🏛️</div>
+                <div class="floating-element elem-2">⭐</div>
+                <div class="floating-element elem-3">🎨</div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Us</span>
+                <h2 class="section-title">Welcome to Clarks Amer</h2>
+                <p class="section-subtitle">A Legacy of Hospitality Since 1971</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="about-highlight">
+                        <h3>50+ Years of Excellence</h3>
+                        <p>
+                            Clarks Amer Jaipur has been welcoming guests for over five decades, offering a rare blend of
+                            heritage architecture, warm Rajasthani hospitality, and thoughtfully designed modern comforts.
+                            From spacious rooms and curated dining experiences to lush green surroundings in the heart of
+                            the city, every stay is crafted to feel personal, memorable, and truly luxurious.
+                        </p>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="images/Facade_Clarks_Amer_Jaipur_-_5_Star_Hotel_in_Jaipur_.webp" alt="Clarks Amer Hotel Exterior" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800'">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="stats-card">
+                        <div class="stat-item">
+                            <h3>50+</h3>
+                            <p>Years of Excellence</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>200+</h3>
+                            <p>Luxury Rooms</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>4.5★</h3>
+                            <p>Guest Rating</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Accommodation</span>
+                <h2 class="section-title">Luxurious Rooms & Suites</h2>
+                <p class="section-subtitle">Elegant Comfort in Every Space</p>
+            </div>
+            <div class="rooms-grid">
+                <div class="room-card" data-room="deluxe">
+                    <div class="room-image">
+                        <img src="images/Club_Room_2_urgodx.webp" alt="Deluxe Room" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600'">
+                        <div class="room-overlay">
+                            <button class="view-details-btn" onclick="openRoomModal('deluxe')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Deluxe Room</h3>
+                        <p>Spacious rooms with modern amenities and elegant décor</p>
+                        <div class="room-features">
+                            <span>🛏️ King Bed</span>
+                            <span>🛁 Bathtub</span>
+                            <span>🌐 WiFi</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price-label">From</span>
+                            <span class="price">₹8,452</span>
+                            <span class="price-unit">/night</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-card" data-room="suite">
+                    <div class="room-image">
+                        <img src="images/Clarks_Suite10_szp7vt.webp" alt="Executive Suite" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600'">
+                        <div class="room-overlay">
+                            <button class="view-details-btn" onclick="openRoomModal('suite')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Executive Suite</h3>
+                        <p>Luxurious suites with separate living area and premium amenities</p>
+                        <div class="room-features">
+                            <span>🛏️ King Bed</span>
+                            <span>🛋️ Living Room</span>
+                            <span>🥂 Minibar</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price-label">From</span>
+                            <span class="price">₹15,000</span>
+                            <span class="price-unit">/night</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-card" data-room="presidential">
+                    <div class="room-image">
+                        <img src="images/presidential_Suite_2_xxjj50.webp" alt="Presidential Suite" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600'">
+                        <div class="room-overlay">
+                            <button class="view-details-btn" onclick="openRoomModal('presidential')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Presidential Suite</h3>
+                        <p>The ultimate luxury experience with panoramic city views</p>
+                        <div class="room-features">
+                            <span>👑 Premium</span>
+                            <span>🏙️ City View</span>
+                            <span>🍾 Butler Service</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price-label">From</span>
+                            <span class="price">₹35,000</span>
+                            <span class="price-unit">/night</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="rooms-cta">
+                <button class="btn-primary" onclick="openBooking()">Book Your Room Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Visual Journey</span>
+                <h2 class="section-title">Our Gallery</h2>
+                <p class="section-subtitle">Explore the Beauty of Clarks Amer</p>
+            </div>
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="rooms">Rooms</button>
+                <button class="filter-btn" data-filter="pool">Pool & Spa</button>
+                <button class="filter-btn" data-filter="dining">Dining</button>
+                <button class="filter-btn" data-filter="lobby">Lobby</button>
+            </div>
+            <div class="gallery-grid">
+                    <div class="gallery-item" data-category="pool">
+                    <img src="images/DSC00344_e96670a0.webp" alt="Swimming Pool" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600'">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Swimming Pool</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="images/Superior_rooms_at_clarks_amer_3_jomze9.webp" alt="Luxury Room" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600'">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Luxury Room</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dining">
+                    <img src="images/Fine_dining_in_Jaipur__at_Clarks_Amer,_our_hotel_in_Jaipur_987_98.webp" alt="Fine Dining" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600'">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Fine Dining</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="lobby">
+                    <img src="images/Facade_Clarks_Amer_Jaipur_-_5_Star_Hotel_in_Jaipur_.webp" alt="Grand Lobby" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=600'">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Grand Lobby</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="pool">
+                    <img src="images/DSCF5007_(1).webp" alt="Pool Area" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600'">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Pool Area</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="images/Clarks_Suite17_jropft.webp" alt="Suite View" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600'">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Suite View</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dining">
+                    <img src="images/Fine_dining_in_Jaipur__at_Clarks_Amer,_our_hotel_in_Jaipur_987_0.webp" alt="Restaurant" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600'">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Restaurant</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="lobby">
+                    <img src="images/penthouse_at_clarks_amer_13_e1cpza.webp" alt="Hotel Exterior" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600'">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Hotel Exterior</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurant Section -->
+    <section id="restaurant" class="restaurant">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Culinary Excellence</span>
+                <h2 class="section-title">Our Restaurants</h2>
+                <p class="section-subtitle">Savor Authentic Rajasthani Flavors & International Cuisine</p>
+            </div>
+            <div class="restaurant-content">
+                <div class="restaurant-grid">
+                    <div class="restaurant-card">
+                        <div class="restaurant-image">
+                            <img src="images/Fine_dining_in_Jaipur__at_Clarks_Amer,_our_hotel_in_Jaipur_987_98.webp" alt="Amber Restaurant" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600'">
+                            <div class="restaurant-overlay">
+                                <span class="restaurant-name">Amber</span>
+                                <span class="restaurant-type">Fine Dining</span>
+                            </div>
+                        </div>
+                        <div class="restaurant-info">
+                            <h3>Amber Restaurant</h3>
+                            <p>Elegant fine dining with Rajasthani and Continental cuisine.</p>
+                            <div class="restaurant-features">
+                                <span>🍽️ Multi-Cuisine</span>
+                                <span>🥂 Wine Collection</span>
+                                <span>👥 Private Dining</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="restaurant-card">
+                        <div class="restaurant-image">
+                            <img src="images/Fine_dining_in_Jaipur__at_Clarks_Amer,_our_hotel_in_Jaipur_987_0.webp" alt="Poolside Café" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600'">
+                            <div class="restaurant-overlay">
+                                <span class="restaurant-name">Poolside Café</span>
+                                <span class="restaurant-type">Casual Dining</span>
+                            </div>
+                        </div>
+                        <div class="restaurant-info">
+                            <h3>Poolside Café</h3>
+                            <p>Casual dining by the pool with light meals and refreshing beverages.</p>
+                            <div class="restaurant-features">
+                                <span>🏊 Pool View</span>
+                                <span>☕ Beverages</span>
+                                <span>🌅 Garden Views</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="restaurant-card">
+                        <div class="restaurant-image">
+                            <img src="images/DSCF0098_zd3vki.webp" alt="The Bar" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=600'">
+                            <div class="restaurant-overlay">
+                                <span class="restaurant-name">The Bar</span>
+                                <span class="restaurant-type">Lounge & Bar</span>
+                            </div>
+                        </div>
+                        <div class="restaurant-info">
+                            <h3>The Bar</h3>
+                            <p>A sophisticated lounge offering premium cocktails, fine wines, and a curated selection of spirits in a cozy atmosphere.</p>
+                            <div class="restaurant-features">
+                                <span>🍸 Craft Cocktails</span>
+                                <span>🎵 Live Music</span>
+                                <span>💺 Comfortable Seating</span>
+                            </div>
+                            <div class="restaurant-hours">
+                                <span class="hours-label">Hours:</span>
+                                <span class="hours-value">11:00 AM - 12:00 AM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="restaurant-cta">
+                    <div class="cta-content">
+                        <h3>Reserve Your Table</h3>
+                        <p>Experience exceptional dining with advance reservations</p>
+                        <button class="btn-primary" onclick="scrollToSection('contact')">Make Reservation</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spa Section -->
+    <section id="spa" class="spa">
+        <div class="spa-background">
+            <div class="spa-bg-image" style="background-image: url('images/DSC00344_e96670a0.webp');"></div>
+            <div class="spa-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Wellness & Rejuvenation</span>
+                <h2 class="section-title">Spa & Wellness Center</h2>
+                <p class="section-subtitle">Indulge in Traditional Therapies & Modern Wellness Treatments</p>
+            </div>
+            <div class="spa-content">
+                <div class="spa-services">
+                    <div class="service-card">
+                        <div class="service-icon">🧘‍♀️</div>
+                        <h3>Ayurvedic Massage</h3>
+                        <p>Ancient healing techniques using herbal oils for complete relaxation.</p>
+                        <div class="service-duration">60-90 min</div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🌿</div>
+                        <h3>Herbal Therapies</h3>
+                        <p>Natural treatments using Rajasthan's indigenous herbs and oils.</p>
+                        <div class="service-duration">45-60 min</div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">💆‍♀️</div>
+                        <h3>Signature Treatments</h3>
+                        <p>Exclusive spa rituals combining traditional and contemporary practices.</p>
+                        <div class="service-duration">90-120 min</div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🏊‍♂️</div>
+                        <h3>Fitness Center</h3>
+                        <p>State-of-the-art gymnasium with modern equipment.</p>
+                        <div class="service-duration">Open 24/7</div>
+                    </div>
+                </div>
+
+                <div class="spa-facilities">
+                    <div class="facility-item">
+                        <div class="facility-image">
+                            <img src="images/Gym_and_fitness_centre_at_Hotel_Clars_Amer_Jaipur_-_Business_Hotel_in_Jaipur_asdfdf.avif" alt="Fitness Center" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400'">
+                        </div>
+                        <div class="facility-info">
+                            <h4>Modern Fitness Center</h4>
+                            <p>Equipped with latest cardio and strength training equipment</p>
+                        </div>
+                    </div>
+
+                    <div class="facility-item">
+                        <div class="facility-image">
+                            <img src="images/DSCF8001_ccwjbg.webp" alt="Spa Treatment Room" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1596178060810-fb4bd482ee2c?w=400'">
+                        </div>
+                        <div class="facility-info">
+                            <h4>Private Treatment Rooms</h4>
+                            <p>Serene and comfortable spaces for personalized wellness experiences</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="spa-cta">
+                    <div class="cta-text">
+                        <h3>Book Your Wellness Experience</h3>
+                        <p>Transform your stay with our rejuvenating spa treatments</p>
+                    </div>
+                    <div class="cta-buttons">
+                            <button class="btn-primary" onclick="openBooking()">Book Treatment</button>
+                            <button class="btn-secondary" onclick="scrollToSection('contact')">View Packages</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stories Section -->
+    <section id="stories" class="stories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Guest Experiences</span>
+                <h2 class="section-title">Stories & Experiences</h2>
+                <p class="section-subtitle">Discover the Magic of Clarks Amer Through Our Guests' Eyes</p>
+            </div>
+            <div class="stories-content">
+                <div class="stories-grid">
+                    <div class="story-card featured">
+                        <div class="story-image">
+                            <img src="images/Superior_rooms_at_clarks_amer_3_jomze9.webp" alt="Guest Story" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=500'">
+                            <div class="story-badge">Featured</div>
+                        </div>
+                        <div class="story-content">
+                            <div class="story-meta">
+                                <span class="story-author">Sarah & Michael Johnson</span>
+                                <span class="story-location">New York, USA</span>
+                            </div>
+                            <h3>A Royal Honeymoon Experience</h3>
+                            <p>"Our honeymoon at Clarks Amer was absolutely magical. The blend of heritage and luxury created unforgettable memories."</p>
+                            <div class="story-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text">5.0</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="story-card">
+                        <div class="story-content">
+                            <div class="story-meta">
+                                <span class="story-author">Rajesh Kumar</span>
+                                <span class="story-location">Mumbai, India</span>
+                            </div>
+                            <h3>Business Excellence</h3>
+                            <p>"Perfect venue for corporate meetings. The conference facilities are top-notch and service is impeccable."</p>
+                            <div class="story-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text">4.9</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="story-card">
+                        <div class="story-content">
+                            <div class="story-meta">
+                                <span class="story-author">Emma Thompson</span>
+                                <span class="story-location">London, UK</span>
+                            </div>
+                            <h3>Cultural Immersion</h3>
+                            <p>"The hotel organized wonderful cultural experiences. From cooking classes to heritage walks, every moment was enriching."</p>
+                            <div class="story-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text">4.8</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="story-card">
+                        <div class="story-content">
+                            <div class="story-meta">
+                                <span class="story-author">Ahmed Al-Rashid</span>
+                                <span class="story-location">Dubai, UAE</span>
+                            </div>
+                            <h3>Family Paradise</h3>
+                            <p>"Amazing family-friendly hotel with excellent facilities. The kids loved the pool and cultural activities."</p>
+                            <div class="story-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text">4.9</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stories-stats">
+                    <div class="stat-item">
+                        <h3>15,000+</h3>
+                        <p>Happy Guests</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>4.8★</h3>
+                        <p>Average Rating</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>98%</h3>
+                        <p>Would Recommend</p>
+                    </div>
+                </div>
+
+                <div class="stories-cta">
+                    <h3>Share Your Experience</h3>
+                    <p>Join our community of satisfied guests and share your story</p>
+                    <button class="btn-primary" onclick="openReviewModal()">Write a Review</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers Section -->
+    <section id="offers" class="offers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Special Deals</span>
+                <h2 class="section-title">New Year 2026 Offers</h2>
+                <p class="section-subtitle">Celebrate the New Year in Style</p>
+            </div>
+            <div class="offers-grid">
+                <div class="offer-card featured-offer">
+                    <div class="offer-badge">New Year Special</div>
+                    <div class="offer-content">
+                        <h3>Celebrating Our Bond 2026</h3>
+                        <p class="offer-description">Celebrate togetherness with Clarks Amer's exclusive 2026 offer. Enjoy 26% discount on luxury stays.</p>
+                        <div class="offer-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Validity</span>
+                                <span class="detail-value">22nd Dec 2025 - 31st Jan 2026</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Stay Period</span>
+                                <span class="detail-value">1st Jan - 31st Jan 2026</span>
+                            </div>
+                            <div class="discount-badge">
+                                <span class="discount-percent">26%</span>
+                                <span class="discount-text">OFF</span>
+                            </div>
+                        </div>
+                        <button class="btn-primary" onclick="openBooking()">Book Now</button>
+                    </div>
+                </div>
+
+                <div class="offer-card">
+                    <div class="offer-content">
+                        <h3>Weekend Getaway</h3>
+                        <p class="offer-description">Perfect weekend escape with complimentary breakfast and late checkout</p>
+                        <div class="offer-details">
+                            <div class="discount-badge small">
+                                <span class="discount-percent">20%</span>
+                                <span class="discount-text">OFF</span>
+                            </div>
+                        </div>
+                        <button class="btn-secondary" onclick="openBooking()">Book Now</button>
+                    </div>
+                </div>
+
+                <div class="offer-card">
+                    <div class="offer-content">
+                        <h3>Extended Stay</h3>
+                        <p class="offer-description">Stay 3+ nights and enjoy exclusive discounts and complimentary services</p>
+                        <div class="offer-details">
+                            <div class="discount-badge small">
+                                <span class="discount-percent">15%</span>
+                                <span class="discount-text">OFF</span>
+                            </div>
+                        </div>
+                        <button class="btn-secondary" onclick="openBooking()">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">We're Here to Help You Plan Your Perfect Stay</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h4>Address</h4>
+                        <p>Clarks Amer, JLN Marg, Malviya Nagar,<br>Jaipur, Rajasthan 302017, India</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📞</div>
+                        <h4>Phone</h4>
+                        <p>+91-141-256 2691<br>+91-141-256 2692</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">✉️</div>
+                        <h4>Email</h4>
+                        <p>info@clarksamerjaipur.com<br>reservations@clarksamerjaipur.com</p>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" aria-label="Your Name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" aria-label="Your Email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" aria-label="Your Phone" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" aria-label="Your Message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CLARKS AMER</h3>
+                    <p class="footer-subtitle">JAIPUR</p>
+                    <p>50+ years of excellence in hospitality. Experience luxury in the heart of Rajasthan.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#rooms">Rooms</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#offers">Offers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#rooms">Room Booking</a></li>
+                        <li><a href="#offers">Special Offers</a></li>
+                        <li><a href="#contact">Event Planning</a></li>
+                        <li><a href="#contact">Weddings</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                    </div>
+                    <p class="copyright">© 2026 Clarks Amer Jaipur. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeBooking()">&times;</span>
+            <h2>Book Your Stay</h2>
+            <form id="bookingForm" class="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Check-in Date</label>
+                        <input type="date" id="checkin" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Check-out Date</label>
+                        <input type="date" id="checkout" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Guests</label>
+                        <select id="guests" required>
+                            <option value="1">1 Guest</option>
+                            <option value="2" selected>2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5+">5+ Guests</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Room Type</label>
+                        <select id="roomType" required>
+                            <option value="deluxe">Deluxe Room</option>
+                            <option value="suite">Executive Suite</option>
+                            <option value="presidential">Presidential Suite</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" id="guestName" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="guestEmail" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone</label>
+                    <input type="tel" id="guestPhone" required>
+                </div>
+                <button type="submit" class="btn-primary">Complete Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Room Details Modal -->
+    <div id="roomModal" class="modal">
+        <div class="modal-content room-modal-content">
+            <span class="close-modal" onclick="closeRoomModal()">&times;</span>
+            <div id="roomModalBody"></div>
+        </div>
+    </div>
+
+    <!-- Review Modal -->
+    <div id="reviewModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeReviewModal()">&times;</span>
+            <h2>Write a Review</h2>
+            <p class="modal-subtitle">Share your experience at Clarks Amer Jaipur</p>
+            <form id="reviewForm" class="review-form">
+                <div class="form-group">
+                    <label>Your Name</label>
+                    <input type="text" id="reviewerName" name="reviewerName" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label>Your Email</label>
+                    <input type="email" id="reviewerEmail" name="reviewerEmail" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label>Rating</label>
+                    <div class="rating-input">
+                        <input type="radio" id="star5" name="rating" value="5" required>
+                        <label for="star5" class="star-label">★</label>
+                        <input type="radio" id="star4" name="rating" value="4">
+                        <label for="star4" class="star-label">★</label>
+                        <input type="radio" id="star3" name="rating" value="3">
+                        <label for="star3" class="star-label">★</label>
+                        <input type="radio" id="star2" name="rating" value="2">
+                        <label for="star2" class="star-label">★</label>
+                        <input type="radio" id="star1" name="rating" value="1">
+                        <label for="star1" class="star-label">★</label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Your Review</label>
+                    <textarea id="reviewText" name="reviewText" placeholder="Share your experience..." rows="6" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Submit Review</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Gallery Lightbox -->
+    <div id="galleryLightbox" class="lightbox">
+        <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+        <img id="lightboxImage" src="" alt="">
+        <button class="lightbox-prev" onclick="changeLightboxImage(-1)">‹</button>
+        <button class="lightbox-next" onclick="changeLightboxImage(1)">›</button>
+    </div>
+
+    <!-- AI Bot Widget -->
+    <div id="aiBot" class="ai-bot">
+        <button class="bot-toggle" onclick="toggleBot()">
+            <span class="bot-icon">🤖</span>
+        </button>
+        <div class="bot-window" id="botWindow">
+            <div class="bot-header">
+                <h4>AI Assistant</h4>
+                <button class="bot-minimize" onclick="toggleBot()">−</button>
+            </div>
+            <div class="bot-messages" id="botMessages">
+                <div class="bot-message">
+                    <p>Hello! I'm your AI assistant. How can I help you with your stay at Clarks Amer Jaipur?</p>
+                </div>
+            </div>
+            <div class="bot-input-area">
+                <input type="text" id="botInput" placeholder="Ask me anything..." onkeypress="handleBotInput(event)">
+                <button onclick="sendBotMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
